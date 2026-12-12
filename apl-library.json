@@ -1,0 +1,20 @@
+{
+  "name": "pydantic_extra_types",
+  "package": "pydantic-extra-types",
+  "version": "1.0.0",
+  "title": "مكتبة pydantic_extra_types للغة APL",
+  "description": "مكتبة pydantic_extra_types للغة APL. كلمات عربية للغة APL تلف حزمة pydantic_extra_types.",
+  "entry": "pydantic_extra_types_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pydantic-extra-types"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pydantic_extra_types"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pydantic_extra_types"
+}
